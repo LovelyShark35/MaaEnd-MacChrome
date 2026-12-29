@@ -1,0 +1,5 @@
+{
+    "allow_refresh": false,
+    "refresh_above": 500,
+    "stop_below": 300
+}
